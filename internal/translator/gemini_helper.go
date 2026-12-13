@@ -137,11 +137,13 @@ func mapDetailMediaResolution(detail openai.ChatCompletionContentPartImageImageU
 		return genai.PartMediaResolutionLevelMediaResolutionMedium, nil
 	case openai.ChatCompletionContentPartImageImageURLDetailHigh:
 		return genai.PartMediaResolutionLevelMediaResolutionHigh, nil
+	case openai.ChatCompletionContentPartImageImageURLDetailUltraHigh:
+		return genai.PartMediaResolutionLevelMediaResolutionUltraHigh, nil
 	case openai.ChatCompletionContentPartImageImageURLDetailAuto:
 		// Return unspecified to indicate no specific resolution should be set
 		return genai.PartMediaResolutionLevelMediaResolutionUnspecified, nil
 	default:
-		return "", fmt.Errorf("%w: unsupported detail level: %q (supported: low, medium, high, auto)", internalapi.ErrInvalidRequestBody, detail)
+		return "", fmt.Errorf("%w: unsupported detail level: %q (supported: low, medium, high, ultra_high, auto)", internalapi.ErrInvalidRequestBody, detail)
 	}
 }
 
