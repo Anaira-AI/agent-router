@@ -3293,6 +3293,11 @@ func TestMapDetailMediaResolution(t *testing.T) {
 			expectedResolution: genai.PartMediaResolutionLevelMediaResolutionHigh,
 		},
 		{
+			name:               "ultra high detail",
+			detail:             openai.ChatCompletionContentPartImageImageURLDetailUltraHigh,
+			expectedResolution: genai.PartMediaResolutionLevelMediaResolutionUltraHigh,
+		},
+		{
 			name:               "auto detail - returns unspecified for default behavior",
 			detail:             openai.ChatCompletionContentPartImageImageURLDetailAuto,
 			expectedResolution: genai.PartMediaResolutionLevelMediaResolutionUnspecified,

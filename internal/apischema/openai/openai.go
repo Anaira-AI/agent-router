@@ -141,8 +141,9 @@ const (
 	ChatCompletionContentPartImageImageURLDetailAuto ChatCompletionContentPartImageImageURLDetail = "auto"
 	ChatCompletionContentPartImageImageURLDetailLow  ChatCompletionContentPartImageImageURLDetail = "low"
 	// medium is only supported in gemini-3
-	ChatCompletionContentPartImageImageURLDetailMedium ChatCompletionContentPartImageImageURLDetail = "medium"
-	ChatCompletionContentPartImageImageURLDetailHigh   ChatCompletionContentPartImageImageURLDetail = "high"
+	ChatCompletionContentPartImageImageURLDetailMedium    ChatCompletionContentPartImageImageURLDetail = "medium"
+	ChatCompletionContentPartImageImageURLDetailHigh      ChatCompletionContentPartImageImageURLDetail = "high"
+	ChatCompletionContentPartImageImageURLDetailUltraHigh ChatCompletionContentPartImageImageURLDetail = "ultra_high"
 )
 
 type ChatCompletionContentPartImageImageURLParam struct {
